@@ -20,6 +20,8 @@ If you want to take a crude and direct approach to handling caching (i.e., compl
 
 Say goodbye to name collisions and specificity nightmares! Choose how imported files should be scoped.
 
+See the [[guide on creating scoped files|Defining Scoped Files]].
+
 - **Scope categories by:** Choose to define category-scoped files using the category's alias or ID.
 - **Scope articles by:** Choose to define article-scoped files using the article's alias or ID.
 - **Scope pages by:** Choose to define page-scoped files using the menu item's alias or ID.
@@ -46,6 +48,9 @@ Customize the layout configuration for the template.
 - **Max Text Width:** Set a maximum width for text elements. This is useful for setting a default, comfortable line length.
 - **Max Content Width:** Set the maximum width for page content.
 - **Content Padding:** Set the amount of horizontal padding when the page is narrower than the maximum content width.
+
+These last settings relate to customizing the navigation menu. See the [[guide on customizing menu behavior|Customizing Menu Behavior]].
+
 - **Base Nav Type:** Choose a base navigation menu style to build from, or use your own custom one.
 - **Nav Lifecycle Time:** Define the time between navigation menu states (i.e. the time it takes to go from open to closed). Use this to set up menu animation timing.
 
