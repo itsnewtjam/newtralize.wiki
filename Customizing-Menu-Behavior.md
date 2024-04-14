@@ -10,3 +10,5 @@ If you set the base menu type to "Custom", you will need to create 2 files so yo
 - `/js/nav/custom.js`
 
 These files will automatically be included by the template, and you can use these to define the styles and behavior of your custom menu type.
+
+You can access the value of the [[Nav Lifecycle Time setting|Template Settings#layout-settings]] in CSS with the `--_nav-time` variable, and in JavaScript with `newtralizeData['nav_time']`.
