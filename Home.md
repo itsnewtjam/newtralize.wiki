@@ -1,3 +1,5 @@
+# Getting Started
+
 Welcome to newtralize! This guide is designed to walk you through setting up a new site using the template, introducing some of it's features along the way.
 
 ## Basic Settings
@@ -33,8 +35,6 @@ The last setting controls the lifecycle time of the menu's animations in millise
 ## Scoped Files
 
 Last but not least, let's talk about scoped files. With newtralize, you have the ability to include CSS, JavaScript, and PHP files on specific pages, menus, articles, or categories.
-
-# Getting Started
 
 This means you can avoid having to get creative when naming your CSS classes and avoid loading files you don't need.
 
