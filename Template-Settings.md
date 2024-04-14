@@ -16,7 +16,7 @@ If you want to take a crude and direct approach to handling caching (i.e., compl
 - **Avoid Caching CSS Files:** Add a query parameter to CSS links to prevent browser caching.
 - **Avoid Caching JS Files:** Add a query parameter to JS files to prevent browser caching.
 
-## Scoped Cope
+## Scoped Code
 
 Say goodbye to name collisions and specificity nightmares! Choose how imported files should be scoped.
 
@@ -37,17 +37,17 @@ If you're utilizing Google Tag Manager, Google Analytics, or the Meta Pixel, you
 
 newtralize provides and easy way to include your own FontAwesome kits.
 
-**Custom FontAwesome URL:** Enter the URL path for your FontAwesome kit here. E.g. `https://kit.fontawesome.com/KIT-CODE-HERE.js`
+- **Custom FontAwesome URL:** Enter the URL path for your FontAwesome kit here. E.g. `https://kit.fontawesome.com/KIT-CODE-HERE.js`
 
 ## Layout Settings
 
 Customize the layout configuration for the template.
 
-**Max Text Width:** Set a maximum width for text elements. This is useful for setting a default, comfortable line length.
-**Max Content Width:** Set the maximum width for page content.
-**Content Padding:** Set the amount of horizontal padding when the page is narrower than the maximum content width.
-**Base Nav Type:** Choose a base navigation menu style to build from, or use your own custom one.
-**Nav Lifecycle Time:** Define the time between navigation menu states (i.e. the time it takes to go from open to closed). Use this to set up menu animation timing.
+- **Max Text Width:** Set a maximum width for text elements. This is useful for setting a default, comfortable line length.
+- **Max Content Width:** Set the maximum width for page content.
+- **Content Padding:** Set the amount of horizontal padding when the page is narrower than the maximum content width.
+- **Base Nav Type:** Choose a base navigation menu style to build from, or use your own custom one.
+- **Nav Lifecycle Time:** Define the time between navigation menu states (i.e. the time it takes to go from open to closed). Use this to set up menu animation timing.
 
 ## Module Positions
 
