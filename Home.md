@@ -1,6 +1,6 @@
 # Getting Started
 
-Welcome to newtralize! This guide is designed to walk you through setting up a new site using the template, introducing some of it's features along the way.
+Welcome to newtralize! This guide is designed to walk you through setting up a new site using the template, introducing some of its features along the way.
 
 ## Basic Settings
 
